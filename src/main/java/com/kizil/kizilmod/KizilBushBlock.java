@@ -12,6 +12,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.BushBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -21,7 +22,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-public class KizilBushBlock extends BushBlock {
+public class KizilBushBlock extends BushBlock implements BonemealableBlock {
     public static final IntegerProperty AGE = BlockStateProperties.AGE_1;
     /** Ровно одни игровые сутки. */
     public static final int GROW_TICKS = 24000;
@@ -77,5 +78,23 @@ public class KizilBushBlock extends BushBlock {
             level.scheduleTick(pos, this, GROW_TICKS);
         }
         return InteractionResult.sidedSuccess(level.isClientSide);
+    }
+
+    // ---- Костная мука: мгновенно выращивает ягоды ----
+
+    @Override
+    public boolean isValidBonemealTarget(net.minecraft.world.level.LevelReader level, BlockPos pos,
+                                         BlockState state, boolean isClient) {
+        return state.getValue(AGE) == 0;
+    }
+
+    @Override
+    public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state) {
+        return true;
+    }
+
+    @Override
+    public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
+        level.setBlock(pos, state.setValue(AGE, 1), Block.UPDATE_CLIENTS);
     }
 }

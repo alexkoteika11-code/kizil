@@ -1,1 +1,13 @@
-{"pack":{"description":"Kizil mod resources","pack_format":15}}
+{
+  "pack": {
+    "description": "Kizil mod resources",
+    "pack_format": 15
+  },
+  "language": {
+    "rue_ua": {
+      "name": "Русинськый",
+      "region": "Підкарпатя, Україна",
+      "bidirectional": false
+    }
+  }
+}
