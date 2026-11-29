@@ -45,7 +45,7 @@ public class KizilBushBlock extends BushBlock implements BonemealableBlock {
 
     @Override
     public ItemStack getCloneItemStack(BlockGetter level, BlockPos pos, BlockState state) {
-        return new ItemStack(ModItems.KIZIL.get());
+        return new ItemStack(ModItems.KIZIL_BRANCH.get());
     }
 
     @Override
@@ -72,6 +72,9 @@ public class KizilBushBlock extends BushBlock implements BonemealableBlock {
         if (!level.isClientSide) {
             int count = 1 + level.random.nextInt(4); // 1..4
             popResource(level, pos, new ItemStack(ModItems.KIZIL.get(), count));
+            if (level.random.nextFloat() < 0.2f) { // 20% шанс получить ветвь
+                popResource(level, pos, new ItemStack(ModItems.KIZIL_BRANCH.get()));
+            }
             level.playSound(null, pos, SoundEvents.SWEET_BERRY_BUSH_PICK_BERRIES, SoundSource.BLOCKS,
                     1.0f, 0.8f + level.random.nextFloat() * 0.4f);
             level.setBlock(pos, state.setValue(AGE, 0), Block.UPDATE_CLIENTS);

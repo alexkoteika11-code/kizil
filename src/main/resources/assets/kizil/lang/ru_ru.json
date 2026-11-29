@@ -3,5 +3,11 @@
   "item.kizil.dried_kizil": "Сушёный кизил",
   "item.kizil.kizil_with_cracklings": "Кизил со шкварками",
   "item.kizil.kizil_chips": "Кизиловые чипсы \"Дядя Анус\" со вкусом пачки",
-  "block.kizil.kizil_bush": "Куст кизила"
+  "block.kizil.kizil_bush": "Куст кизила",
+  "item.kizil.kizil_branch": "Ветвь кизила",
+  "block.kizil.chicory": "Цикорий",
+  "item.kizil.chicory": "Цикорий",
+  "item.kizil.church_hematogen": "Церковный гематоген с цикорием и кизилом",
+  "item.kizil.steamed_monastic_oat_rusk": "Овсяный монастырский сухарь на пару",
+  "item.kizil.kizil_icecream": "Мороженое «Солёный сквашеный кизил»"
 }

@@ -23,6 +23,14 @@ public class KizilMod {
             event.accept(ModItems.DRIED_KIZIL);
             event.accept(ModItems.KIZIL_WITH_CRACKLINGS);
             event.accept(ModItems.KIZIL_CHIPS);
+            event.accept(ModItems.CHURCH_HEMATOGEN);
+            event.accept(ModItems.STEAMED_MONASTIC_OAT_RUSK);
+            event.accept(ModItems.KIZIL_ICECREAM);
+            event.accept(ModItems.CHICORY);
+        }
+        if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+            event.accept(ModItems.KIZIL_BRANCH);
+            event.accept(ModItems.CHICORY);
         }
     }
 }
