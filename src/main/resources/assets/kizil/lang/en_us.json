@@ -9,5 +9,22 @@
   "item.kizil.chicory": "Chicory",
   "item.kizil.church_hematogen": "Church Hematogen with Chicory and Cornelian Cherry",
   "item.kizil.steamed_monastic_oat_rusk": "Steamed Monastic Oat Rusk",
-  "item.kizil.kizil_icecream": "Ice Cream \"Salted Fermented Cornelian Cherry\""
+  "item.kizil.kizil_icecream": "Ice Cream \"Salted Fermented Cornelian Cherry\"",
+  "item.kizil.rusk_brick": "Rye Brick",
+  "block.kizil.rusk_bricks": "Rye Brick Wall Block",
+  "block.kizil.rusk_brick_stairs": "Rye Brick Stairs",
+  "block.kizil.rusk_brick_slab": "Rye Brick Slab",
+  "block.kizil.rusk_brick_fence": "Rye Brick Fence",
+  "block.kizil.kizil_block": "Kizilyak (Cornelian Cherry Block)",
+  "item.kizil.kizilische": "Mega Cornelian Cherry",
+  "item.kizil.mega_seed": "Mega Seed",
+  "item.kizil.kizil_arrow": "Kizil Tip Arrow",
+  "item.kizil.beef_tapeworm": "Beef Tapeworm",
+  "effect.kizil.indigestion": "Indigestion",
+  "item.kizil.kutya": "Kutya",
+  "item.kizil.large_sweet_kutya": "Large Pot of Sweet Kutya",
+  "block.kizil.kizil_leaves": "Cornelian Cherry Leaves",
+  "block.kizil.kizil_log": "Cornelian Cherry Log",
+  "entity.kizil.kizilische": "Mega Cornelian Cherry",
+  "entity.kizil.kizil_arrow": "Kizil Tip Arrow"
 }
