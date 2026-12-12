@@ -3,8 +3,10 @@ package com.kizil.kizilmod;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemNameBlockItem;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Block;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -17,7 +19,7 @@ public class ModItems {
 
     /** Ветвь кизила: ею сажается куст. */
     public static final RegistryObject<Item> KIZIL_BRANCH = ITEMS.register("kizil_branch",
-            () -> new ItemNameBlockItem(ModBlocks.KIZIL_BUSH.get(), new Item.Properties()));
+            () -> new KizilBranchItem(ModBlocks.KIZIL_BUSH.get(), new Item.Properties()));
 
     /** Цикорий: сажается как цветок; если съесть — смерть. */
     public static final RegistryObject<Item> CHICORY = ITEMS.register("chicory",
@@ -80,4 +82,58 @@ public class ModItems {
                             .effect(new MobEffectInstance(MobEffects.REGENERATION, 20, 0), 1.0f)
                             .effect(new MobEffectInstance(MobEffects.CONFUSION, 20, 0), 1.0f)
                             .build())));
+
+    // ---------------- новое ----------------
+
+    private static RegistryObject<Item> blockItem(String name, RegistryObject<Block> block) {
+        return ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
+    }
+
+    /** Ржаной кирпич: получается из печи (жарка монастырского сухаря). */
+    public static final RegistryObject<Item> RUSK_BRICK = ITEMS.register("rusk_brick",
+            () -> new Item(new Item.Properties()));
+
+    /** Кизилище: бросается как яйцо, 5 сердец урона, роняет мега семечко. */
+    public static final RegistryObject<Item> KIZILISCHE = ITEMS.register("kizilische",
+            () -> new KizilischeItem(new Item.Properties().stacksTo(16)));
+
+    public static final RegistryObject<Item> MEGA_SEED = ITEMS.register("mega_seed",
+            () -> new Item(new Item.Properties()));
+
+    /** Кизил-остриё: стрела, 9,5 сердец урона. */
+    public static final RegistryObject<Item> KIZIL_ARROW = ITEMS.register("kizil_arrow",
+            () -> new KizilArrowItem(new Item.Properties()));
+
+    /** Бычий цепень: если съесть — несварение на час. */
+    public static final RegistryObject<Item> BEEF_TAPEWORM = ITEMS.register("beef_tapeworm",
+            () -> new TapewormItem(new Item.Properties()
+                    .food(new FoodProperties.Builder()
+                            .nutrition(0).saturationMod(0.0f).alwaysEat().build())));
+
+    /** Кутя: 3 единицы голода, тошнота 5 с, возвращает миску. */
+    public static final RegistryObject<Item> KUTYA = ITEMS.register("kutya",
+            () -> new RemainderFoodItem(new Item.Properties().stacksTo(1)
+                    .food(new FoodProperties.Builder()
+                            .nutrition(6).saturationMod(0.6f)
+                            .effect(new MobEffectInstance(MobEffects.CONFUSION, 5 * 20, 0), 1.0f)
+                            .build()),
+                    () -> Items.BOWL));
+
+    /** Большая кастрюля сладкой кути: весь голод, тошнота 30 с, возвращает ведро. */
+    public static final RegistryObject<Item> LARGE_SWEET_KUTYA = ITEMS.register("large_sweet_kutya",
+            () -> new RemainderFoodItem(new Item.Properties().stacksTo(1)
+                    .food(new FoodProperties.Builder()
+                            .nutrition(20).saturationMod(0.6f)
+                            .effect(new MobEffectInstance(MobEffects.CONFUSION, 30 * 20, 0), 1.0f)
+                            .build()),
+                    () -> Items.BUCKET));
+
+    // блоки
+    public static final RegistryObject<Item> RUSK_BRICKS = blockItem("rusk_bricks", ModBlocks.RUSK_BRICKS);
+    public static final RegistryObject<Item> RUSK_BRICK_STAIRS = blockItem("rusk_brick_stairs", ModBlocks.RUSK_BRICK_STAIRS);
+    public static final RegistryObject<Item> RUSK_BRICK_SLAB = blockItem("rusk_brick_slab", ModBlocks.RUSK_BRICK_SLAB);
+    public static final RegistryObject<Item> RUSK_BRICK_FENCE = blockItem("rusk_brick_fence", ModBlocks.RUSK_BRICK_FENCE);
+    public static final RegistryObject<Item> KIZIL_BLOCK = blockItem("kizil_block", ModBlocks.KIZIL_BLOCK);
+    public static final RegistryObject<Item> KIZIL_LOG = blockItem("kizil_log", ModBlocks.KIZIL_LOG);
+    public static final RegistryObject<Item> KIZIL_LEAVES = blockItem("kizil_leaves", ModBlocks.KIZIL_LEAVES);
 }

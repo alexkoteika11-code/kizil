@@ -75,6 +75,9 @@ public class KizilBushBlock extends BushBlock implements BonemealableBlock {
             if (level.random.nextFloat() < 0.2f) { // 20% шанс получить ветвь
                 popResource(level, pos, new ItemStack(ModItems.KIZIL_BRANCH.get()));
             }
+            if (level.random.nextFloat() < 0.001f) { // 0,1% шанс получить кизилище
+                popResource(level, pos, new ItemStack(ModItems.KIZILISCHE.get()));
+            }
             level.playSound(null, pos, SoundEvents.SWEET_BERRY_BUSH_PICK_BERRIES, SoundSource.BLOCKS,
                     1.0f, 0.8f + level.random.nextFloat() * 0.4f);
             level.setBlock(pos, state.setValue(AGE, 0), Block.UPDATE_CLIENTS);
