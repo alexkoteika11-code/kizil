@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": {
+  "item": "kizil:steamed_monastic_oat_rusk"
+ },
+ "result": "kizil:rusk_brick",
+ "experience": 0.1,
+ "cookingtime": 200
+}
