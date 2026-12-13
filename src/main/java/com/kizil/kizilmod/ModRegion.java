@@ -1,0 +1,32 @@
+package com.kizil.kizilmod;
+
+import com.mojang.datafixers.util.Pair;
+import java.util.function.Consumer;
+import net.minecraft.core.Registry;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.biome.Biomes;
+import net.minecraft.world.level.biome.Climate;
+import terrablender.api.Region;
+import terrablender.api.RegionType;
+
+/**
+ * Наш регион мира. Внутри него ванильная раскладка биомов сохраняется, но:
+ * болото -> Долина Кизила (плоская низина на уровне моря с лужами),
+ * лес    -> Багряная Твердыня (немного выше долины, плавный рельеф).
+ */
+public class ModRegion extends Region {
+    public ModRegion(ResourceLocation name, int weight) {
+        super(name, RegionType.OVERWORLD, weight);
+    }
+
+    @Override
+    public void addBiomes(Registry<Biome> registry,
+                          Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> mapper) {
+        this.addModifiedVanillaOverworldBiomes(mapper, builder -> {
+            builder.replaceBiome(Biomes.SWAMP, ModBiomes.KIZIL_VALLEY);
+            builder.replaceBiome(Biomes.FOREST, ModBiomes.CRIMSON_STRONGHOLD);
+        });
+    }
+}

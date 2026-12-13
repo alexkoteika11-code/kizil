@@ -1,0 +1,124 @@
+{
+ "feature": "kizil:poppy_water_single",
+ "placement": [
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:all_of",
+    "predicates": [
+     {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:air"
+     },
+     {
+      "type": "minecraft:would_survive",
+      "state": {
+       "Name": "minecraft:poppy"
+      }
+     },
+     {
+      "type": "minecraft:any_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         1,
+         -1,
+         0
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       },
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         -1,
+         -1,
+         0
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       },
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         0,
+         -1,
+         1
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       },
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         0,
+         -1,
+         -1
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       },
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         2,
+         -1,
+         0
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       },
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         -2,
+         -1,
+         0
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       },
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         0,
+         -1,
+         2
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       },
+       {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+         0,
+         -1,
+         -2
+        ],
+        "fluids": [
+         "minecraft:water",
+         "minecraft:flowing_water"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

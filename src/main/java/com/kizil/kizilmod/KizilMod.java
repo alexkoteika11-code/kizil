@@ -1,5 +1,6 @@
 package com.kizil.kizilmod;
 
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.level.block.ComposterBlock;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -7,6 +8,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import terrablender.api.Regions;
 
 @Mod(KizilMod.MODID)
 public class KizilMod {
@@ -24,6 +26,8 @@ public class KizilMod {
 
     private void commonSetup(FMLCommonSetupEvent event) {
         event.enqueueWork(() -> {
+            // вес региона: чем больше, тем больше мира занимают наши биомы
+            Regions.register(new ModRegion(new ResourceLocation(MODID, "overworld"), 4));
             ComposterBlock.COMPOSTABLES.put(ModItems.KIZIL.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.KIZIL_BRANCH.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.CHICORY.get(), 0.65F);

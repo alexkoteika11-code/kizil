@@ -26,5 +26,7 @@
   "block.kizil.kizil_leaves": "Кизиловая листва",
   "block.kizil.kizil_log": "Кизиловое бревно",
   "entity.kizil.kizilische": "Кизилище",
-  "entity.kizil.kizil_arrow": "Кизил-остриё"
+  "entity.kizil.kizil_arrow": "Кизил-остриё",
+  "biome.kizil.kizil_valley": "Долина Кизила",
+  "biome.kizil.crimson_stronghold": "Багряная Твердыня"
 }

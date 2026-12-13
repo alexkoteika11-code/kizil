@@ -26,5 +26,7 @@
   "block.kizil.kizil_leaves": "Cornelian Cherry Leaves",
   "block.kizil.kizil_log": "Cornelian Cherry Log",
   "entity.kizil.kizilische": "Mega Cornelian Cherry",
-  "entity.kizil.kizil_arrow": "Kizil Tip Arrow"
+  "entity.kizil.kizil_arrow": "Kizil Tip Arrow",
+  "biome.kizil.kizil_valley": "Kizil Valley",
+  "biome.kizil.crimson_stronghold": "Crimson Stronghold"
 }
