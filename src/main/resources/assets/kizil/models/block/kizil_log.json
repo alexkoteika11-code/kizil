@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "kizil:block/kizil_log_top",
+  "side": "kizil:block/kizil_log"
+ }
+}

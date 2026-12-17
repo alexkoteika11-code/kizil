@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "S",
+  "#",
+  "C"
+ ],
+ "key": {
+  "S": {
+   "item": "kizil:mega_seed"
+  },
+  "#": {
+   "item": "minecraft:stick"
+  },
+  "C": {
+   "item": "kizil:chicory"
+  }
+ },
+ "result": {
+  "item": "kizil:kizil_arrow",
+  "count": 4
+ }
+}
