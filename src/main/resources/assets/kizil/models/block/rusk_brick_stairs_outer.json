@@ -1,8 +1,0 @@
-{
- "parent": "minecraft:block/outer_stairs",
- "textures": {
-  "bottom": "kizil:block/rusk_bricks",
-  "top": "kizil:block/rusk_bricks",
-  "side": "kizil:block/rusk_bricks"
- }
-}
