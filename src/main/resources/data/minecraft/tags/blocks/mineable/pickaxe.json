@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "kizil:rusk_bricks",
+  "kizil:rusk_brick_stairs",
+  "kizil:rusk_brick_slab",
+  "kizil:rusk_brick_fence",
+  "kizil:kizil_block"
+ ]
+}
