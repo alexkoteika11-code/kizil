@@ -1,9 +1,7 @@
 package com.kizil.kizilmod;
 
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.ComposterBlock;
-import net.minecraft.world.level.block.FireBlock;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
@@ -31,13 +29,6 @@ public class KizilMod {
 
     private void commonSetup(FMLCommonSetupEvent event) {
         event.enqueueWork(() -> {
-            // горючесть как у обычных деревянных блоков
-            FireBlock fire = (FireBlock) Blocks.FIRE;
-            fire.setFlammable(ModBlocks.KIZIL_PLANKS.get(), 5, 20);
-            fire.setFlammable(ModBlocks.KIZIL_DOOR.get(), 5, 20);
-            fire.setFlammable(ModBlocks.KIZIL_TRAPDOOR.get(), 5, 20);
-            fire.setFlammable(ModBlocks.KIZIL_LOG.get(), 5, 5);
-            fire.setFlammable(ModBlocks.KIZIL_LEAVES.get(), 30, 60);
             ComposterBlock.COMPOSTABLES.put(ModItems.KIZIL.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.KIZIL_BRANCH.get(), 0.3F);
             ComposterBlock.COMPOSTABLES.put(ModItems.CHICORY.get(), 0.65F);

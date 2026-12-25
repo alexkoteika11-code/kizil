@@ -96,7 +96,7 @@ public class ModBlocks {
     // ---- дерево ----
 
     public static final RegistryObject<Block> KIZIL_LOG = BLOCKS.register("kizil_log",
-            () -> new RotatedPillarBlock(BlockBehaviour.Properties.of()
+            () -> new FlammableLogBlock(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.WOOD)
                     .strength(2.0F)
                     .sound(SoundType.WOOD)
@@ -129,10 +129,10 @@ public class ModBlocks {
     }
 
     public static final RegistryObject<Block> KIZIL_PLANKS = BLOCKS.register("kizil_planks",
-            () -> new Block(woodProps()));
+            () -> new FlammableBlock(woodProps()));
 
     public static final RegistryObject<Block> KIZIL_DOOR = BLOCKS.register("kizil_door",
-            () -> new DoorBlock(BlockBehaviour.Properties.of()
+            () -> new FlammableDoorBlock(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.WOOD)
                     .strength(3.0F)
                     .sound(SoundType.WOOD)
@@ -141,7 +141,7 @@ public class ModBlocks {
                     .pushReaction(PushReaction.DESTROY), BlockSetType.OAK));
 
     public static final RegistryObject<Block> KIZIL_TRAPDOOR = BLOCKS.register("kizil_trapdoor",
-            () -> new TrapDoorBlock(BlockBehaviour.Properties.of()
+            () -> new FlammableTrapDoorBlock(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.WOOD)
                     .strength(3.0F)
                     .sound(SoundType.WOOD)
