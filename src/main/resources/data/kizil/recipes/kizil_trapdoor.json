@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "kizil:kizil_planks"
+  }
+ },
+ "result": {
+  "item": "kizil:kizil_trapdoor",
+  "count": 2
+ }
+}

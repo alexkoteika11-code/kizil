@@ -1,0 +1,22 @@
+{
+ "type": "kizil:canning",
+ "ingredients": [
+  {
+   "item": "kizil:kizil"
+  },
+  {
+   "item": "minecraft:wheat_seeds"
+  },
+  {
+   "item": "minecraft:beetroot_seeds"
+  },
+  {
+   "item": "minecraft:beetroot"
+  }
+ ],
+ "result": {
+  "item": "kizil:humus_kizil",
+  "count": 1
+ },
+ "redstone": 1
+}

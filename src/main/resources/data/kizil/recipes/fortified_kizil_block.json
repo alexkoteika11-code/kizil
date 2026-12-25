@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "BDB",
+  "DKD",
+  "BDB"
+ ],
+ "key": {
+  "B": {
+   "item": "kizil:kizil_branch"
+  },
+  "D": {
+   "item": "kizil:dried_kizil"
+  },
+  "K": {
+   "item": "kizil:kizil_block"
+  }
+ },
+ "result": {
+  "item": "kizil:fortified_kizil_block",
+  "count": 1
+ }
+}

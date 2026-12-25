@@ -1,0 +1,19 @@
+{
+ "type": "kizil:canning",
+ "ingredients": [
+  {
+   "item": "minecraft:snowball"
+  },
+  {
+   "item": "kizil:kizil"
+  },
+  {
+   "item": "minecraft:gravel"
+  }
+ ],
+ "result": {
+  "item": "kizil:kizil_icecream",
+  "count": 1
+ },
+ "redstone": 1
+}

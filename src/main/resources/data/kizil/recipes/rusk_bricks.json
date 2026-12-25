@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "BRB",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "kizil:kizil_branch"
+  },
+  "R": {
+   "item": "kizil:rusk_brick"
+  }
+ },
+ "result": {
+  "item": "kizil:rusk_bricks",
+  "count": 1
+ }
+}

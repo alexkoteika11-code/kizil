@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " T ",
+  "CIC",
+  " B "
+ ],
+ "key": {
+  "T": {"item": "kizil:beef_tapeworm"},
+  "C": {"item": "kizil:kizil_with_cracklings"},
+  "I": {"item": "kizil:kizilische"},
+  "B": {"item": "minecraft:bowl"}
+ },
+ "result": {"item": "kizil:herdsman_nut", "count": 1}
+}

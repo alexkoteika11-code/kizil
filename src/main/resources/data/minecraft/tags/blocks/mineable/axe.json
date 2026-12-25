@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "values": [
+  "kizil:kizil_log",
+  "kizil:kizil_planks",
+  "kizil:kizil_door",
+  "kizil:kizil_trapdoor",
+  "kizil:kizil_sign",
+  "kizil:kizil_wall_sign"
+ ]
+}

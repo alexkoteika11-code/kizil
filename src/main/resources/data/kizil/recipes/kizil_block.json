@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "KKK",
+  "KKK",
+  "KKK"
+ ],
+ "key": {
+  "K": {
+   "item": "kizil:kizil"
+  }
+ },
+ "result": {
+  "item": "kizil:kizil_block",
+  "count": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "kizil:canning",
+ "ingredients": [
+  {
+   "item": "kizil:kizil"
+  },
+  {
+   "item": "kizil:kizil"
+  }
+ ],
+ "result": {
+  "item": "kizil:jelly",
+  "count": 1
+ },
+ "redstone": 1
+}

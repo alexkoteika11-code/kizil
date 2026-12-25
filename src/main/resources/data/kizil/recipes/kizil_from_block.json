@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "kizil:kizil_block"
+  }
+ ],
+ "result": {
+  "item": "kizil:kizil",
+  "count": 9
+ }
+}
