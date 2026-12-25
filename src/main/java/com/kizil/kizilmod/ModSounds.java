@@ -21,4 +21,13 @@ public class ModSounds {
     /** Результат забирают из консервашки. */
     public static final RegistryObject<SoundEvent> TAKING_TIN_CAN = SOUNDS.register("taking_tin_can",
             () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(KizilMod.MODID, "taking_tin_can")));
+
+    public static final RegistryObject<SoundEvent> OPEN_ICECREAM = SOUNDS.register("open_icecream",
+            () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(KizilMod.MODID, "open_icecream")));
+
+    public static final RegistryObject<SoundEvent> OPEN_JELLY = SOUNDS.register("open_jelly",
+            () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(KizilMod.MODID, "open_jelly")));
+
+    public static final RegistryObject<SoundEvent> OPEN_HUMMUS = SOUNDS.register("open_hummus",
+            () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(KizilMod.MODID, "open_hummus")));
 }

@@ -29,10 +29,10 @@ public class CannerScreen extends AbstractContainerScreen<CannerMenu> {
         this.inventoryLabelY = this.imageHeight - 94;
         addRenderableWidget(Button.builder(Component.translatable("gui.kizil.canner.start"),
                         b -> Minecraft.getInstance().gameMode.handleInventoryButtonClick(menu.containerId, 0))
-                .bounds(leftPos + 98, topPos + 70, 70, 16).build());
+                .bounds(leftPos + 90, topPos + 70, 82, 16).build());
         addRenderableWidget(Button.builder(Component.translatable("gui.kizil.canner.book"),
                         b -> showBook = !showBook)
-                .bounds(leftPos + 7, topPos + 17, 40, 18).build());
+                .bounds(leftPos + 6, topPos + 17, 44, 18).build());
     }
 
     @Override

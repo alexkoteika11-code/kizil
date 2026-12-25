@@ -40,7 +40,7 @@
  "block.kizil.canner": "Консервашка",
  "container.kizil.canner": "Консервашка",
  "gui.kizil.canner.start": "Консервировать",
- "gui.kizil.canner.book": "Книга",
+ "gui.kizil.canner.book": "Рецепты",
  "gui.kizil.canner.book_title": "Рецепты",
  "gui.kizil.canner.empty": "Рецептов нет",
  "gui.kizil.canner.redstone": "Красная пыль: %s",
@@ -49,8 +49,9 @@
  "item.kizil.humus_kizil": "Хумус с кизилом и посыпкой",
  "item.kizil.jelly": "Конфитюр",
  "tooltip.kizil.canned.opened": "Открыто: осталось порций %s из %s",
- "tooltip.kizil.canned.closed": "Натяните, чтобы открыть",
+ "tooltip.kizil.canned.closed": "Потяни, чтобы открыть",
  "subtitles.kizil.swallow": "Глоток",
  "subtitles.kizil.canner": "Консервашка работает",
- "subtitles.kizil.taking_tin_can": "Консерва вынута"
+ "subtitles.kizil.taking_tin_can": "Консерва вынута",
+ "subtitles.kizil.open_can": "Банка открыта"
 }

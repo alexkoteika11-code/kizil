@@ -80,7 +80,8 @@ public class ModItems {
     public static final RegistryObject<Item> KIZIL_ICECREAM = ITEMS.register("kizil_icecream",
             () -> new CannedFoodItem(new Item.Properties(), 4, 0.3f, 20, java.util.List.of(
                     () -> new MobEffectInstance(MobEffects.CONFUSION, 20, 0),
-                    () -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 6 * 20, 0))));
+                    () -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 6 * 20, 0)),
+                    ModSounds.OPEN_ICECREAM::get));
 
     // ---------------- новое ----------------
 
@@ -155,13 +156,13 @@ public class ModItems {
 
     /** Хумус: 2,5 ножки голода. */
     public static final RegistryObject<Item> HUMUS = ITEMS.register("humus",
-            () -> new CannedFoodItem(new Item.Properties(), 5, 1.0f, 0));
+            () -> new CannedFoodItem(new Item.Properties(), 5, 1.0f, 0, ModSounds.OPEN_HUMMUS::get));
 
     /** Хумус с кизилом и посыпкой: 3 ножки, регенерация 2 с. */
     public static final RegistryObject<Item> HUMUS_KIZIL = ITEMS.register("humus_kizil",
-            () -> new CannedFoodItem(new Item.Properties(), 6, 0.8f, 2 * 20));
+            () -> new CannedFoodItem(new Item.Properties(), 6, 0.8f, 2 * 20, ModSounds.OPEN_HUMMUS::get));
 
     /** Конфитюр: 1 ножка, регенерация 6 с. */
     public static final RegistryObject<Item> JELLY = ITEMS.register("jelly",
-            () -> new CannedFoodItem(new Item.Properties(), 2, 0.6f, 6 * 20));
+            () -> new CannedFoodItem(new Item.Properties(), 2, 0.6f, 6 * 20, ModSounds.OPEN_JELLY::get));
 }

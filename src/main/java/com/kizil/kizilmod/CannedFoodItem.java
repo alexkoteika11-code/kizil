@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.function.Supplier;
 import javax.annotation.Nullable;
 import net.minecraft.network.chat.Component;
-import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.stats.Stats;
 import net.minecraft.util.Mth;
@@ -34,18 +34,22 @@ public class CannedFoodItem extends Item {
     private final int regenTicks;
     /** Дополнительные эффекты при каждой порции. */
     private final List<Supplier<MobEffectInstance>> extraEffects;
+    /** Звук открытия банки. */
+    private final Supplier<SoundEvent> openSound;
 
-    public CannedFoodItem(Properties properties, int nutrition, float saturation, int regenTicks) {
-        this(properties, nutrition, saturation, regenTicks, List.of());
+    public CannedFoodItem(Properties properties, int nutrition, float saturation, int regenTicks,
+                          Supplier<SoundEvent> openSound) {
+        this(properties, nutrition, saturation, regenTicks, List.of(), openSound);
     }
 
     public CannedFoodItem(Properties properties, int nutrition, float saturation, int regenTicks,
-                          List<Supplier<MobEffectInstance>> extraEffects) {
+                          List<Supplier<MobEffectInstance>> extraEffects, Supplier<SoundEvent> openSound) {
         super(properties.stacksTo(16));
         this.nutrition = nutrition;
         this.saturation = saturation;
         this.regenTicks = regenTicks;
         this.extraEffects = extraEffects;
+        this.openSound = openSound;
     }
 
     private static boolean isOpened(ItemStack stack) {
@@ -134,7 +138,7 @@ public class CannedFoodItem extends Item {
             opened.getOrCreateTag().putBoolean("Opened", true);
             opened.getOrCreateTag().putInt("Uses", MAX_USES);
             level.playSound(null, entity.getX(), entity.getY(), entity.getZ(),
-                    SoundEvents.IRON_TRAPDOOR_OPEN, SoundSource.PLAYERS, 0.8F, 1.6F);
+                    openSound.get(), SoundSource.PLAYERS, 1.0F, 1.0F);
             if (opened != stack && !level.isClientSide) {
                 if (!(entity instanceof Player player) || !player.getInventory().add(opened)) {
                     entity.spawnAtLocation(opened);

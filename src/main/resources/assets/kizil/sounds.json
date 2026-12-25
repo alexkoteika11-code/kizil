@@ -16,5 +16,23 @@
    "kizil:taking_tin_can"
   ],
   "subtitle": "subtitles.kizil.taking_tin_can"
+ },
+ "open_icecream": {
+  "sounds": [
+   "kizil:open_icecream"
+  ],
+  "subtitle": "subtitles.kizil.open_can"
+ },
+ "open_jelly": {
+  "sounds": [
+   "kizil:open_jelly"
+  ],
+  "subtitle": "subtitles.kizil.open_can"
+ },
+ "open_hummus": {
+  "sounds": [
+   "kizil:open_hummus"
+  ],
+  "subtitle": "subtitles.kizil.open_can"
  }
 }
