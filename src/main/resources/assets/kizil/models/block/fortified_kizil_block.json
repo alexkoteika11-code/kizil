@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "kizil:block/fortified_kizil_top",
+  "bottom": "kizil:block/fortified_kizil_bottom",
+  "side": "kizil:block/fortified_kizil_side"
+ }
+}

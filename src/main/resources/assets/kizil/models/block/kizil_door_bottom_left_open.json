@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/door_bottom_left_open",
+ "textures": {
+  "bottom": "kizil:block/kizil_door_bottom",
+  "top": "kizil:block/kizil_door_top"
+ }
+}
