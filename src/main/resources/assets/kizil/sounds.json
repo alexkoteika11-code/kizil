@@ -1,0 +1,20 @@
+{
+ "swallow": {
+  "sounds": [
+   "kizil:swallow"
+  ],
+  "subtitle": "subtitles.kizil.swallow"
+ },
+ "canner": {
+  "sounds": [
+   "kizil:canner"
+  ],
+  "subtitle": "subtitles.kizil.canner"
+ },
+ "taking_tin_can": {
+  "sounds": [
+   "kizil:taking_tin_can"
+  ],
+  "subtitle": "subtitles.kizil.taking_tin_can"
+ }
+}

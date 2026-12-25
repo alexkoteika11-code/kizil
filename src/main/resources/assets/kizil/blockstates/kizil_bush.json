@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0,growth=0": {
+      "model": "kizil:block/kizil_bush_empty"
+    },
+    "age=0,growth=1": {
+      "model": "kizil:block/kizil_bush_empty"
+    },
+    "age=1,growth=0": {
+      "model": "kizil:block/kizil_bush_full"
+    },
+    "age=1,growth=1": {
+      "model": "kizil:block/kizil_bush_full"
+    }
+  }
+}

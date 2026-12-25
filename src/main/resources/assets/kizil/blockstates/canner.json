@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "done=false": {
+   "model": "kizil:block/canner_empty"
+  },
+  "done=true": {
+   "model": "kizil:block/canner_done"
+  }
+ }
+}

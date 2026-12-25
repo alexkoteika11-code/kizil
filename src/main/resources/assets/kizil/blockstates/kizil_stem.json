@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "growth=2": {
+      "model": "kizil:block/kizil_stem"
+    },
+    "growth=3": {
+      "model": "kizil:block/kizil_stem"
+    },
+    "growth=4": {
+      "model": "kizil:block/kizil_stem"
+    }
+  }
+}
